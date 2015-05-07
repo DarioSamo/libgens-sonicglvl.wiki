@@ -1,4 +1,5 @@
 ### Required:
+Install/Extract all of the following:
 * Visual C++ 2010 Express: https://app.vssps.visualstudio.com/profile/review?download=true&family=VisualStudioCExpress&release=VisualStudio2010 (2010's Toolchain is required due to Havok 2010 2.0 SDK only having binaries up to 2010).
 * Havok SDKs for Programmers (2010.2.0, VS2008): http://www.havok.com/try-havok (Alternative Mirror of the Free version: )
 * FBX SDK 2015.1: http://usa.autodesk.com/adsk/servlet/pc/item?siteID=123112&id=10775847 (FBX SDK 2015.1 VS2010 or newer)
@@ -6,12 +7,9 @@
 
 ### Instructions:
 There's already a solution file configured to build with the above tools, all you need to do is set up the dependencies on the right directory. 
-
-* Install/Extract all the required dependencies, and copy their contents into:
-1. FBX SDK to /depends/fbxsdk/
-2. Ogre3D SDK to /depends/ogre/
-3. Havok SDK to /depends/hk2010_2_0_r1/
-
+* Copy the contents of the FBX SDK to /depends/fbxsdk/
+* Copy the contents of the Ogre3D SDK to /depends/ogre/
+* Copy the contents of the Havok SDK to /depends/hk2010_2_0_r1/
 * Open **/src/libgens-sonicglvl.sln** in Visual C++ 2010 Express.
 * Switch to **Release | Win32** Configuration. (Debug not configured yet)
 * "Build > Build Solution" or "Build > Rebuild Solution".
