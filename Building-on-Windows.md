@@ -7,9 +7,9 @@ Install/Extract all of the following:
 
 ### Instructions:
 There's already a solution file configured to build with the above tools, all you need to do is set up the dependencies on the right directory. 
-* Copy the contents of the FBX SDK to /depends/fbxsdk/
-* Copy the contents of the Ogre3D SDK to /depends/ogre/
-* Copy the contents of the Havok SDK to /depends/hk2010_2_0_r1/
+* Copy the contents of the **FBX SDK** to /depends/fbxsdk/
+* Copy the contents of the **Ogre3D SDK** to /depends/ogre/
+* Copy the contents of the **Havok SDK** to /depends/hk2010_2_0_r1/
 * Open **/src/libgens-sonicglvl.sln** in Visual C++ 2010 Express.
 * Switch to **Release | Win32** Configuration. (Debug not configured yet)
 * "Build > Build Solution" or "Build > Rebuild Solution".
