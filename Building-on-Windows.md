@@ -6,6 +6,9 @@ Install/Extract all of the following:
 * Ogre3D 1.9 SDK: http://sourceforge.net/projects/ogre/files/ogre/1.9/1.9/OgreSDK_vc10_v1-9-0.exe/download
 
 ### Instructions:
+If you haven't already done so, clone the repository by installing the git windows command line tools, and running the next command:
+* git clone https://github.com/DarioSamo/libgens-sonicglvl
+
 There's already a solution file configured to build with the above tools, all you need to do is set up the dependencies on the right directory. 
 * Copy the contents of the **FBX SDK** to */depends/fbxsdk/*
 * Copy the contents of the **Ogre3D SDK** to */depends/ogre/*
