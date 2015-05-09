@@ -11,3 +11,6 @@ Welcome to the libgens-sonicglvl wiki!
 * Installing game resources
 * Opening/editing a stage
 * Importing custom terrain
+
+### Reporting Issues
+* How to report issues.
