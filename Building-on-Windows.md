@@ -1,7 +1,7 @@
 ### Required:
 Install/Extract all of the following:
 * Visual C++ 2010 Express: https://app.vssps.visualstudio.com/profile/review?download=true&family=VisualStudioCExpress&release=VisualStudio2010 (2010's Toolchain is required due to Havok 2010 2.0 SDK only having binaries up to 2008).
-* Havok SDKs for Programmers (2010.2.0, VS2008) Free Trial License for Non-Commercial use: https://software.intel.com/sites/havok/en/ (Alternative Mirror of the Free version: *todo*)
+* Havok SDKs for Programmers (2010.2.0, VS2008) Free Trial License for Non-Commercial use: http://pastebin.com/dqR4vR5x
 * FBX SDK 2015.1: http://usa.autodesk.com/adsk/servlet/pc/item?siteID=123112&id=10775847 (FBX SDK 2015.1 VS2010 or newer)
 * Ogre3D 1.9 SDK: http://sourceforge.net/projects/ogre/files/ogre/1.9/1.9/OgreSDK_vc10_v1-9-0.exe/download
 
