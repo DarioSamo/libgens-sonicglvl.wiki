@@ -11,6 +11,7 @@ If you haven't already done so, clone the repository by installing the git windo
 
 There's already a solution file configured to build with the above tools, all you need to do is set up the dependencies on the right directory. 
 * Copy the contents of the **FBX SDK** to */depends/fbxsdk/*
+    * Copy the include and lib directories from the resulting installation to this folder.
 * Copy the contents of the **Havok SDK** to */depends/hk2010_2_0_r1/*
 * Copy the contents of the **boost** library to */depends/boost/*
     * Make sure that the boost folder is placed alongside the .gitignore and boost.txt files, refer to the boost.txt file for an example file structure.
