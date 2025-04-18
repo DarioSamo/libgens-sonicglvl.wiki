@@ -1,9 +1,9 @@
 ### Required:
 Install/Extract all of the following:
-* Visual C++ 2010 Express: https://web.archive.org/web/20130119053217/https://download.microsoft.com/download/1/E/5/1E5F1C0A-0D5B-426A-A603-1798B951DDAE/VS2010Express1.iso (2010's Toolchain is required due to Havok 2010 2.0 SDK only having binaries up to 2008).
-* Havok SDKs for Programmers (2010.2.0, VS2008) Free Trial License for Non-Commercial use: http://pastebin.com/dqR4vR5x
-* FBX SDK 2015.1: https://www.autodesk.com/developer-network/platform-technologies/fbx-sdk-2015 (FBX SDK 2015.1 VS2010 or newer)
-* Ogre3D 1.9 SDK: http://sourceforge.net/projects/ogre/files/ogre/1.9/1.9/OgreSDK_vc10_v1-9-0.exe/download
+* Visual Studio 2022 (Desktop Development with C++): https://visualstudio.microsoft.com/
+* Havok SDKs for Programmers (2010.2.0) Free Trial License for Non-Commercial use: http://pastebin.com/dqR4vR5x
+* FBX SDK 2020.3.2: https://www.autodesk.com/content/dam/autodesk/www/adn/fbx/2020-3-2/fbx202032_fbxsdk_vs2019_win.exe
+* Boost 1.87: https://archives.boost.io/release/1.87.0/source/boost_1_87_0.7z
 
 ### Instructions:
 If you haven't already done so, clone the repository by installing the git windows command line tools, and running the next command:
@@ -11,10 +11,11 @@ If you haven't already done so, clone the repository by installing the git windo
 
 There's already a solution file configured to build with the above tools, all you need to do is set up the dependencies on the right directory. 
 * Copy the contents of the **FBX SDK** to */depends/fbxsdk/*
-* Copy the contents of the **Ogre3D SDK** to */depends/ogre/*
 * Copy the contents of the **Havok SDK** to */depends/hk2010_2_0_r1/*
-* Open **/src/libgens-sonicglvl.sln** in *Visual C++ 2010 Express*.
-* Switch to **Release | Win32** Configuration. (Debug not configured yet)
+* Copy the contents of the **boost** library to */depends/boost/*
+    * Make sure that the boost folder is placed alongside the .gitignore and boost.txt files, refer to the boost.txt file for an example file structure.
+* Open **/src/libgens-sonicglvl.sln** in *Visual Studio 2022*.
+* Switch to **Release | Win32** Configuration.
 * "Build > Build Solution" or "Build > Rebuild Solution".
 
 ### Results:
