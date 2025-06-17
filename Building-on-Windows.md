@@ -16,7 +16,7 @@ There's already a solution file configured to build with the above tools, all yo
 * Copy the contents of the **boost** library to */depends/boost/*
     * Make sure that the boost folder is placed alongside the .gitignore and boost.txt files, refer to the boost.txt file for an example file structure.
 * Open **/src/libgens-sonicglvl.sln** in *Visual Studio 2022*.
-* Switch to **Release | Win32** Configuration.
+* Switch to **Release | Win32** Configuration. Ensure you actually switched, because Visual Studio may show the names of other configurations as **Release -** and trick you.
 * "Build > Build Solution" or "Build > Rebuild Solution".
 
 ### Results:
